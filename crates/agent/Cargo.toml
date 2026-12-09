@@ -1,0 +1,18 @@
+[package]
+name = "openide-agent"
+description = "Agent loop, tools, proposals, checkpoints, and permissions for OpenIDE"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+openide-core = { path = "../core" }
+openide-fs = { path = "../fs" }
+openide-lang = { path = "../lang" }
+openide-mcp = { path = "../mcp" }
+openide-providers = { path = "../providers" }
+
+[lints]
+workspace = true

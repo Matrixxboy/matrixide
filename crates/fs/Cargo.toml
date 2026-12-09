@@ -1,0 +1,20 @@
+[package]
+name = "openide-fs"
+description = "Project filesystem, file watching, and search for OpenIDE"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+gix = { workspace = true }
+grep-matcher = { workspace = true }
+grep-regex = { workspace = true }
+grep-searcher = { workspace = true }
+ignore = { workspace = true }
+notify = { workspace = true }
+thiserror = { workspace = true }
+
+[lints]
+workspace = true

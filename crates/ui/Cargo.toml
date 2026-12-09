@@ -1,0 +1,30 @@
+[package]
+name = "openide-ui"
+description = "GPUI desktop frontend for OpenIDE"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[features]
+default = ["standard"]
+lite = []
+standard = ["lite", "dep:openide-providers", "dep:openide-agent", "dep:openide-mcp"]
+full = ["standard", "dep:openide-ext-host"]
+
+[dependencies]
+openide-core = { path = "../core" }
+openide-fs = { path = "../fs" }
+openide-lang = { path = "../lang" }
+gpui = { workspace = true }
+portable-pty = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+openide-providers = { path = "../providers", optional = true }
+openide-agent = { path = "../agent", optional = true }
+openide-mcp = { path = "../mcp", optional = true }
+openide-ext-host = { path = "../ext-host", optional = true }
+
+[lints]
+workspace = true

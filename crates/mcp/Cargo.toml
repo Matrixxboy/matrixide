@@ -1,0 +1,14 @@
+[package]
+name = "openide-mcp"
+description = "MCP client and server implementation for OpenIDE"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+openide-core = { path = "../core" }
+
+[lints]
+workspace = true
